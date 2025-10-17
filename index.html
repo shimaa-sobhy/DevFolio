@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevFolio - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+</head>
+
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">DevFolio</div>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            <div class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="hero-content w-100">
+            <h1>I am Morgan Freeman</h1>
+            <h4>
+                <span>Designer</span>
+                <span>•</span>
+                <span>Developer</span>
+                <span>•</span>
+                <span>Freelancer</span>
+            </h4>
+            <a href="#portfolio" class="cta-button">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="section-title">
+            <h2>About Me</h2>
+            <p>Get to know me better</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-img">
+                <img src="img/testimonial-2.jpg" alt="Profile">
+            </div>
+            <div class="about-content">
+                <h3>Full Stack Developer</h3>
+                <p>I'm a passionate developer with years of experience creating stunning digital experiences. I love turning complex problems into simple, beautiful, and intuitive designs.</p>
+                <p>My journey started with a curiosity about how things work on the web, and it has evolved into a career dedicated to creating meaningful digital solutions.</p>
+
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>HTML/CSS</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>JavaScript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>React/Vue</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-label">
+                        <span>UI/UX Design</span>
+                        <span>88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="--width: 88%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="section-title">
+            <h2>Services</h2>
+            <p>What I offer</p>
+        </div>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <h3>Web Design</h3>
+                <p>Creating beautiful and functional web designs that engage users and drive conversions.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-code"></i>
+                </div>
+                <h3>Web Development</h3>
+                <p>Building robust and scalable web applications using modern technologies and best practices.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-mobile-alt"></i>
+                </div>
+                <h3>Responsive Design</h3>
+                <p>Ensuring your website looks perfect on all devices and screen sizes.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <h3>UI/UX Design</h3>
+                <p>Crafting user-centered interfaces that are intuitive and delightful.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-search"></i>
+                </div>
+                <h3>SEO Optimization</h3>
+                <p>Optimizing your website for search engines to increase visibility and traffic.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Performance Optimization</h3>
+                <p>Ensuring your website loads fast and performs efficiently for better user experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="counter-section">
+        <div class="counter-grid">
+            <div class="counter-item">
+                <div class="counter-number" data-target="450">0</div>
+                <div class="counter-label">Projects Completed</div>
+            </div>
+            <div class="counter-item">
+                <div class="counter-number" data-target="25">0</div>
+                <div class="counter-label">Years of Experience</div>
+            </div>
+            <div class="counter-item">
+                <div class="counter-number" data-target="550">0</div>
+                <div class="counter-label">Happy Clients</div>
+            </div>
+            <div class="counter-item">
+                <div class="counter-number" data-target="48">0</div>
+                <div class="counter-label">Awards Won</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="section-title">
+            <h2>Portfolio</h2>
+            <p>Recent works</p>
+        </div>
+        <div class="portfolio-filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Design</button>
+            <button class="filter-btn" data-filter="app">App Development</button>
+            <button class="filter-btn" data-filter="graphic">Graphic Design</button>
+        </div>
+        <div class="portfolio-grid">
+            <div class="portfolio-item" data-category="web">
+                <div class="portfolio-img">
+                    <img src="img/work-1.jpg" alt="Project 1">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Modern Website Design</h3>
+                    <span class="portfolio-category">Web Design</span>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="app">
+                <div class="portfolio-img">
+                    <img src="img/work-2.jpg" alt="Project 2">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Mobile App Interface</h3>
+                    <span class="portfolio-category">App Development</span>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="web">
+                <div class="portfolio-img">
+                    <img src="img/work-3.jpg" alt="Project 3">
+                </div>
+                <div class="portfolio-content">
+                    <h3>E-commerce Platform</h3>
+                    <span class="portfolio-category">Web Design</span>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="graphic">
+                <div class="portfolio-img">
+                    <img src="img/work-4.jpg"  alt="Project 4">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Brand Identity Design</h3>
+                    <span class="portfolio-category">Graphic Design</span>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="web">
+                <div class="portfolio-img">
+                    <img src="img/work-5.jpg"  alt="Project 5">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Portfolio Website</h3>
+                    <span class="portfolio-category">Web Design</span>
+                </div>
+            </div>
+            <div class="portfolio-item" data-category="app">
+                <div class="portfolio-img">
+                    <img src="img/work-6.jpg"  alt="Project 6">
+                </div>
+                <div class="portfolio-content">
+                    <h3>Dashboard Application</h3>
+                    <span class="portfolio-category">App Development</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="section-title">
+            <h2>Get In Touch</h2>
+            <p>Let's work together</p>
+        </div>
+        <div class="contact-grid">
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <input type="text" id="name" placeholder="Your Name" required>
+                    <span class="error-message">Please enter your name</span>
+                </div>
+                <div class="form-group">
+                    <input type="email" id="email" placeholder="Your Email" required>
+                    <span class="error-message">Please enter a valid email</span>
+                </div>
+                <div class="form-group">
+                    <input type="text" id="subject" placeholder="Subject" required>
+                    <span class="error-message">Please enter a subject</span>
+                </div>
+                <div class="form-group">
+                    <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                    <span class="error-message">Please enter your message</span>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h4>Address</h4>
+                        <p>329 Washington St Boston, MA 02108</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>(617) 557-0089</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h4>Email</h4>
+                        <p>contact@example.com</p>
+                    </div>
+                </div>
+                <h3 style="margin-top: 40px;">Follow Me</h3>
+                <div class="social-links">
+                    <a href="#" title="Facebook"><i class="fab fa-facebook"></i></a>
+                    <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    <a href="#" title="GitHub"><i class="fab fa-github"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 DevFolio. All rights reserved.</p>
+        <p>Designed & Developed with <i class="fas fa-heart" style="color: #ff4444;"></i></p>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/bootstrap.js"></script>
+</body>
+
+</html>
